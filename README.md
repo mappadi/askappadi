@@ -1,0 +1,2 @@
+# askappadi
+askappdi wilth ollama
